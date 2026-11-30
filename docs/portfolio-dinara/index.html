@@ -1,0 +1,440 @@
+<title>Alimkhan Dinara – Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: hash-routed pages, one per task; bands alternate night, paper and leaf like Dinara's chosen Canva template */
+:root{
+  --night:#10120d; --paper:#f7f9df; --leaf:#26391f; --lime:#d6ea7c; --moss:#6d7a4c; --line:#10120d33;
+  --display:'Cormorant Garamond',Georgia,'Times New Roman',serif; --body:'Manrope',system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--night);font:17px/1.65 var(--body);overflow-x:hidden}
+a{color:inherit}
+.in{max-width:820px;margin:0 auto;padding-block:72px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.night{background:var(--night);color:var(--paper)}.paper{background:var(--paper);color:var(--night)}.leaf{background:var(--leaf);color:var(--paper)}
+.pg{display:none}.pg.act{display:block;animation:rise .5s both}
+@keyframes rise{from{opacity:.4;transform:translateY(10px)}}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance;margin:0;overflow-wrap:normal;word-break:normal;hyphens:manual}
+h2{font-size:clamp(36px,8vw,60px);margin-bottom:18px}h2 i{font-style:italic}
+h2 .n{display:block;font:700 13px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin-bottom:12px}
+.night h2 .n,.leaf h2 .n{color:var(--lime)}
+h3{font-size:clamp(26px,5.4vw,34px);margin:34px 0 10px}
+p{margin:0 0 14px}.lead{font-size:19px;max-width:62ch}
+.meta{font-size:14px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-bottom:22px}
+img{max-width:100%;display:block}
+figure{margin:22px 0}figcaption{font-size:13px;opacity:.7;margin-top:8px}
+.btn{display:inline-block;background:var(--paper);color:var(--night);text-decoration:none;font-weight:700;font-size:15px;padding:12px 24px;border-radius:99px;border:1.5px solid var(--night);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--lime)}
+.paper .btn{background:var(--night);color:var(--paper)}.paper .btn:hover{background:var(--leaf)}
+.orig{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+a:focus-visible,button:focus-visible,summary:focus-visible,.sc input:focus-visible+span{outline:3px solid var(--lime);outline-offset:3px}
+.paper a:focus-visible{outline-color:var(--leaf)}
+
+/* hero */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);color:var(--paper);text-align:center;
+  background:radial-gradient(40% 50% at 18% 22%,#9fbd5c99,transparent 70%),radial-gradient(35% 45% at 82% 30%,#c9dd8a66,transparent 70%),radial-gradient(50% 60% at 60% 85%,#5e7f3399,transparent 70%),radial-gradient(30% 40% at 30% 75%,#e4efb555,transparent 70%),linear-gradient(160deg,#22361a,#0f170b)}
+.hero .in{padding-block:clamp(90px,18vh,170px) clamp(80px,14vh,140px)}
+.hero h1{font-size:clamp(46px,12.5vw,118px);line-height:.98;font-weight:500}
+.hero h1 i{display:block;font-style:italic}
+.hero .btn{margin-top:42px}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:36px;align-items:start}
+.about img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:4px}
+.about h2{font-size:clamp(34px,7vw,52px)}
+@media (max-width:620px){.about{grid-template-columns:1fr}.about img{max-width:260px}}
+
+/* contents */
+.toc{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.toc li{border-bottom:1px solid var(--line)}
+.toc a{display:grid;grid-template-columns:52px minmax(0,1fr) 24px;gap:12px;align-items:baseline;padding:18px 4px;text-decoration:none;transition:background .2s,padding .2s}
+.toc a:hover{background:#d6ea7c55;padding-left:12px}
+.toc b{font:700 14px var(--body);color:var(--moss);letter-spacing:.08em}
+.toc span{font:500 clamp(22px,4.6vw,28px)/1.2 var(--display)}.toc small{display:block;font:14px/1.5 var(--body);opacity:.7;margin-top:2px}
+.toc em{font-style:normal;opacity:.5}
+.files{margin-top:40px}.files h3{margin-top:0}.files ul{margin:0;padding-left:1.1em}.files li{margin:6px 0}
+
+/* drawer */
+#mb{position:fixed;z-index:30;top:calc(12px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px));width:48px;height:48px;border-radius:50%;border:1.5px solid var(--paper);background:var(--night);color:var(--paper);font-size:20px;cursor:pointer;padding:0}
+#dr{position:fixed;z-index:29;top:0;right:0;bottom:0;width:min(320px,86vw);background:var(--night);padding:calc(76px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-right,0px)) 20px 16px;display:flex;flex-direction:column;gap:2px;transform:translateX(105%);visibility:hidden;transition:transform .35s,visibility 0s .35s;overflow-y:auto}
+#dr.o{transform:none;visibility:visible;transition:transform .35s}
+#dr a{color:var(--paper);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}#dr a b{color:var(--lime);margin-right:8px;font-size:13px}
+#dr a:hover,#dr a.cur{background:var(--leaf)}
+
+/* page nav */
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px solid currentColor;border-color:#8888}
+.pn a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 0}.pn a:hover{text-decoration:underline}
+
+/* chat */
+.chat{max-width:520px;border-radius:18px;overflow:hidden;background:#6b6656;margin:22px 0;font-size:15px;line-height:1.5}
+.chat .hd{display:flex;align-items:center;gap:12px;background:#f2f2ef;color:#222;padding:12px 16px}
+.chat .hd img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.chat .hd small{display:block;color:#3c9a55;font-size:12px}
+.chat .bd{display:flex;flex-direction:column;gap:10px;padding:16px}
+.m{max-width:86%;padding:9px 13px 5px;border-radius:14px}.m .t{display:block;text-align:right;font-size:11px;opacity:.6}
+.q{align-self:flex-end;background:#c9c18c;color:#2a2716;border-bottom-right-radius:4px}
+.a{align-self:flex-start;background:#eef0f2;color:#222;border-bottom-left-radius:4px}
+.who{display:flex;gap:14px;align-items:center;margin:18px 0 6px}.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+
+/* lists, tables, cards */
+.rules{counter-reset:r;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.rules li{counter-increment:r;display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff8}
+.rules li::before{content:counter(r);flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--leaf);color:var(--paper);font-weight:700;font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+@media (max-width:680px){.split{grid-template-columns:1fr}}
+.motto{font:italic 500 clamp(24px,5vw,32px)/1.2 var(--display);margin:22px 0 0}
+.task{border-top:1px solid #f7f9df44;padding-top:22px;margin-top:28px}
+.task h3{margin-top:0}.lvl{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--lime);color:var(--night);padding:3px 10px;border-radius:99px;margin-bottom:8px}
+.task ol,.task ul{padding-left:1.2em}.task li{margin:4px 0}
+.leaf a{color:var(--lime)}
+.wide{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14.5px;line-height:1.45;background:#fff;color:var(--night)}
+th,td{border:1px solid #10120d2e;padding:9px 10px;text-align:left;vertical-align:top}th{background:var(--lime);font-weight:700}
+td:first-child{font-weight:600}
+.leaf table{min-width:0}
+.ctx{font-size:15px;opacity:.85}
+.scale{font-size:14px;opacity:.8}
+.essay{max-width:62ch;font-size:18px;line-height:1.75}
+.essay h3{margin-top:0}
+.memo{background:#fffdf2;color:#1b1b16;border:1px solid #10120d22;border-radius:6px;padding:clamp(18px,4vw,30px);font-size:16.5px}
+.memo .hd{border-bottom:1px solid #10120d33;padding-bottom:12px;margin-bottom:16px;line-height:1.7}
+.card{border:1px solid #f7f9df44;border-radius:12px;padding:20px;margin:22px 0}
+.paper .card{border-color:var(--line);background:#fff8}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--night);background:var(--lime);padding:4px 12px;border-radius:99px}
+.st{padding:12px 0;border-bottom:1px solid #f7f9df2e}
+.sc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.sc label{position:relative;cursor:pointer}
+.sc input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.sc span{display:block;padding:6px 11px;border:1px solid #f7f9df66;border-radius:99px;font-size:13px;transition:.15s}
+.sc input:checked+span{background:var(--lime);color:var(--night);border-color:var(--lime)}
+.res{font-weight:700;margin-top:14px;min-height:1.6em}
+.qz{padding-left:1.3em}.qz>li{margin-bottom:16px}.qz b{font-weight:600}.qz ul{margin:6px 0 0;padding-left:1.1em;font-size:15px;opacity:.85}
+.rq{border-top:1px solid #f7f9df33;padding-top:22px;margin-top:26px}
+.rq .qt{font-weight:700;color:var(--lime)}
+.rq img{border-radius:10px;background:#fff;margin:10px 0 12px;width:100%;max-width:615px}
+.thanks{font:italic 500 clamp(26px,6vw,40px)/1.2 var(--display);color:var(--lime);margin-top:44px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<button id="mb" type="button" aria-label="Open the list of tasks" aria-controls="dr" aria-expanded="false">☰</button>
+<nav id="dr" aria-label="Tasks">
+<a href="#home">Home</a>
+<a href="#interview"><b>01</b>Interview</a><a href="#rules"><b>02</b>Rules for group work</a><a href="#quest"><b>03</b>Quest for Kazakhstan</a><a href="#rubrics"><b>04</b>Two rubrics</a><a href="#gifted"><b>05</b>Gifted and talented</a><a href="#essay"><b>06</b>Essay on underachievers</a><a href="#memo"><b>07</b>Memo on Lesson Study</a><a href="#leaders"><b>08</b>Tests for defining leaders</a><a href="#survey"><b>09</b>Questionnaire</a><a href="#results"><b>10</b>Results and review</a>
+</nav>
+
+<!-- HOME -->
+<header class="pg hero" data-p="home"><div class="in">
+<h1>Portfolio of <i>Alimkhan Dinara</i></h1>
+<a class="btn" href="#tasks">View the tasks</a>
+</div></header>
+
+<section class="pg night" data-p="home"><div class="in about">
+<img src="images/profile.jpg" alt="Alimkhan Dinara">
+<div><h2>Hey, I’m <i>Dinara</i></h2>
+<p class="lead">I am a fourth-year student of English Language Education at Akhmet Baitursynuly Regional University. Welcome to my e-portfolio: here are the ten tasks I completed during my studies.</p></div>
+</div></section>
+
+<section class="pg paper" data-p="home" id="contents"><div class="in">
+<h2><i>Task</i> Contents</h2>
+<ol class="toc">
+<li><a href="#interview"><b>01</b><span>Interview with a school English teacher<small>Five questions about group work</small></span><em>→</em></a></li>
+<li><a href="#rules"><b>02</b><span>Rules for group work<small>Ten golden rules for grades 10–11</small></span><em>→</em></a></li>
+<li><a href="#quest"><b>03</b><span>Quest for Kazakhstan<small>A critical thinking quest for grade 8</small></span><em>→</em></a></li>
+<li><a href="#rubrics"><b>04</b><span>Rubrics for assessing two types of work<small>A presentation and a reading task</small></span><em>→</em></a></li>
+<li><a href="#gifted"><b>05</b><span>Reading tasks for gifted and talented<small>Grade 6 · Oliver Twist</small></span><em>→</em></a></li>
+<li><a href="#essay"><b>06</b><span>Essay on underachievers<small>The reasons for underachievement of pupils</small></span><em>→</em></a></li>
+<li><a href="#memo"><b>07</b><span>Memo on Lesson Study<small>What it is, its origins and stages</small></span><em>→</em></a></li>
+<li><a href="#leaders"><b>08</b><span>Two tests for defining leaders<small>One for teachers, one for students</small></span><em>→</em></a></li>
+<li><a href="#survey"><b>09</b><span>Questionnaire on inclusive education<small>Ten questions in Google Forms</small></span><em>→</em></a></li>
+<li><a href="#results"><b>10</b><span>Results of the survey and a short review<small>15 responses, charts and analysis</small></span><em>→</em></a></li>
+</ol>
+<div class="files"><h3>My original files</h3><ul>
+<li><a href="https://canva.link/0ythveud432d44e" target="_blank" rel="noopener">Interview (Canva)</a></li>
+<li><a href="https://canva.link/24ynarsy5uaj791" target="_blank" rel="noopener">Reading tasks for gifted and talented (Canva)</a></li>
+<li><a href="https://canva.link/1s9jfuocqh7jds1" target="_blank" rel="noopener">Two tests for defining leaders (Canva)</a></li>
+<li><a href="https://docs.google.com/document/d/199_rQVmHTGooDOKVajkstXiNKO28RY9q/edit?usp=drive_link&amp;ouid=105748372245752982899&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Quest for Kazakhstan (Google Docs)</a></li>
+<li><a href="https://forms.gle/GBUcghqWs9fhe63R6" target="_blank" rel="noopener">Questionnaire (Google Forms)</a></li>
+</ul></div>
+</div></section>
+
+<!-- 01 -->
+<section class="pg night" data-p="interview"><div class="in">
+<h2><span class="n">Task 01</span>Interview with a school <i>English teacher</i></h2>
+<p class="lead">Topic: the use of group work in education. I asked a school English teacher five questions in a messenger chat.</p>
+<div class="who"><img src="images/profile.jpg" alt="Alimkhan Dinara"><div><b>Interviewer:</b> Alimkhan Dinara<br><b>Interviewee:</b> a school English teacher</div></div>
+<div class="chat" role="log" aria-label="Interview chat">
+<div class="hd"><div><b>English Teacher</b><small>online</small></div></div>
+<div class="bd">
+<div class="m q">How often do you use group work in your lessons?<span class="t">8:30 ✓</span></div>
+<div class="m a">I use group work quite often, usually two or three times a week. It depends on the lesson topic and learning objectives. I believe group activities make lessons more interesting and interactive.<span class="t">8:30</span></div>
+<div class="m q">What are the main benefits of group work for students?<span class="t">8:30 ✓</span></div>
+<div class="m a">Group work helps students develop communication and teamwork skills. They learn to share their ideas, listen to others, and respect different opinions. It also helps shy students become more confident.<span class="t">8:30</span></div>
+<div class="m q">How do you divide students into groups?<span class="t">8:30 ✓</span></div>
+<div class="m a">I use different methods. Sometimes I divide students randomly, and sometimes I make groups according to their abilities and interests. I try to make sure that each group has students with different levels of English.<span class="t">8:30</span></div>
+<div class="m q">What difficulties do you face when organizing group work, and how do you solve them?<span class="t">8:30 ✓</span></div>
+<div class="m a">One of the main difficulties is that some students do all the work while others do not participate enough. Sometimes students also have different opinions. To solve these problems, I give each student a specific role and explain the task clearly. I also monitor the groups during the activity.<span class="t">8:30</span></div>
+<div class="m q">How do you assess each student’s individual contribution to group work?<span class="t">8:30 ✓</span></div>
+<div class="m a">I assess students by observing their participation, communication, creativity, and responsibility. I also consider how well they complete their individual tasks. Sometimes I use peer assessment, where students evaluate each other’s contributions.<span class="t">8:30</span></div>
+</div></div>
+<div class="orig"><a class="btn" href="https://canva.link/0ythveud432d44e" target="_blank" rel="noopener">Open my interview in Canva</a></div>
+<div class="pn"><a href="#tasks">← Contents</a><a href="#rules">Rules for group work →</a></div>
+</div></section>
+
+<!-- 02 -->
+<section class="pg paper" data-p="rules"><div class="in">
+<h2><span class="n">Task 02</span>Rules for <i>group work</i></h2>
+<p class="lead">Ten golden rules for successful group work in grades 10–11. I made them as a classroom poster.</p>
+<div class="split">
+<figure><img src="images/rules.jpg" alt="Poster: 10 golden rules for successful group work, grade 10–11"><figcaption>My poster for the classroom wall</figcaption></figure>
+<div><ol class="rules">
+<li>Respect everyone’s opinions</li><li>Participate actively</li><li>Listen to each other</li><li>Share responsibilities equally</li><li>Support your team members</li><li>Communicate politely</li><li>Respect differences</li><li>Solve disagreements peacefully</li><li>Stay focused and responsible</li><li>Celebrate success together</li>
+</ol>
+<p class="motto">“Together everyone achieves more!”</p></div>
+</div>
+<div class="pn"><a href="#interview">← Interview</a><a href="#quest">Quest for Kazakhstan →</a></div>
+</div></section>
+
+<!-- 03 -->
+<section class="pg leaf" data-p="quest"><div class="in">
+<h2><span class="n">Task 03</span>Quest for <i>Kazakhstan</i></h2>
+<p class="meta">A critical thinking quest · Grade 8 · Discover • Question • Explain · 30 points</p>
+<div class="orig" style="margin-top:0"><a class="btn" href="https://docs.google.com/document/d/199_rQVmHTGooDOKVajkstXiNKO28RY9q/edit?usp=drive_link&amp;ouid=105748372245752982899&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Open my quest in Google Docs</a></div>
+<figure><img src="images/canyon.jpg" alt="Charyn Canyon, Kazakhstan" style="border-radius:8px"><figcaption>Charyn Canyon, Kazakhstan. Photo: Wikimedia Commons, CC0</figcaption></figure>
+<h3>Your mission</h3>
+<p>Welcome, young explorer! You are going on a digital journey around Kazakhstan. You will explore its geography, landmarks, culture and history. Complete the activities from the easiest to the most challenging. Do not just guess: look for clues, compare information, explain your ideas and support your answers with reasons.</p>
+<h3>Learning objectives</h3>
+<ul><li>find and understand information about Kazakhstan using online resources;</li><li>recognise important places, cultural features and geographical facts;</li><li>ask questions, make connections and draw conclusions;</li><li>compare different ideas and explain an opinion with evidence;</li><li>create a short travel proposal for a visitor to Kazakhstan.</li></ul>
+<h3>Quest rules</h3>
+<ol><li>Complete the tasks in order.</li><li>Read the instructions before opening each link.</li><li>Write answers in your own words.</li><li>Use evidence from the online resources.</li><li>Be ready to explain how you reached your conclusions.</li></ol>
+
+<h3>The quest</h3>
+<p>There are five tasks. Each new task requires deeper thinking.</p>
+<div class="task"><span class="lvl">Easy</span><h3>Task 1. Kazakhstan Word Match</h3>
+<p>Goal: learn key words connected with Kazakhstan. Open the online Kazakhstan expedition. Explore the names of places and read the short facts at each stop.</p>
+<p><a href="https://thisiskazakhstan.kz/en/kazakhstan-expedition/" target="_blank" rel="noopener">Kazakhstan Expedition – interactive game</a></p>
+<p>Match each word with its meaning. Write the correct letter.</p>
+<ol><li>steppe</li><li>landmark</li><li>heritage</li><li>canyon</li><li>capital</li></ol>
+<p>A. a large area of flat land with grass and few trees · B. a place or building that is easy to recognise · C. traditions, places and objects passed from the past · D. a deep valley with steep sides · E. the main city where a country’s government is located</p>
+<p><b>Think:</b> Which of these words best describes a place in Kazakhstan that you know? Explain your choice in one or two sentences.</p></div>
+
+<div class="task"><span class="lvl">Easy–Medium</span><h3>Task 2. Kazakhstan Knowledge Quiz</h3>
+<p>Goal: check basic knowledge and learn from explanations. Choose one quiz about geography, cities, nature or culture. Answer the questions and read the explanations.</p>
+<p><a href="https://thisiskazakhstan.kz/en/tools/kazakhstan-quiz/" target="_blank" rel="noopener">Tests about Kazakhstan – online quiz</a></p>
+<p>Record your result: topic chosen and score. Answer the reflection questions:</p>
+<ul><li>Which fact did you already know?</li><li>Which new fact did you learn?</li><li>Which answer was difficult? What information helped you decide?</li></ul></div>
+
+<div class="task"><span class="lvl">Medium</span><h3>Task 3. Landmarks: Look, Think, Identify</h3>
+<p>Goal: use visual clues and check whether statements are true or false. Play the online video quiz about landmarks in Kazakhstan. Pay attention to the pictures and statements.</p>
+<p><a href="https://www.educaplay.com/learning-resources/25083600-landmark.html" target="_blank" rel="noopener">Landmarks – Educaplay Video Quiz</a></p>
+<p>After playing, answer:</p>
+<ul><li>Which Kazakhstan landmark or place was shown?</li><li>What visual clue helped you recognise it?</li><li>Choose one statement from the game. Is it a fact or an opinion? Explain.</li><li>Why is it important to check information instead of trusting a picture or statement immediately?</li></ul></div>
+
+<div class="task"><span class="lvl">Medium–Hard</span><h3>Task 4. Digital Explorer: Investigate a Place</h3>
+<p>Goal: collect information, compare details and make an informed choice. Open the official “Kazakhstan – Land of the Great Steppe” digital resource. Explore its information about geography, tourism, history or culture. Choose one place in Kazakhstan.</p>
+<p><a href="https://www.gov.kz/org/mfa/projects/details/32?lang=en" target="_blank" rel="noopener">Kazakhstan – Land of the Great Steppe (Ministry of Foreign Affairs)</a></p>
+<p>Create a short fact file: name of the place; where it is located; what it is famous for; what visitors can see or learn there; what makes this place important for Kazakhstan.</p>
+<p><b>Critical-thinking challenge:</b> Would you recommend this place to a foreign visitor? Give two reasons and one detail from the resource to support your answer.</p></div>
+
+<div class="task"><span class="lvl">Challenging</span><h3>Task 5. Plan a Journey and Defend Your Choice</h3>
+<p>Goal: solve a real-life task, evaluate options and justify a decision. Imagine that a group of Grade 8 students from another country will visit Kazakhstan for three days. Your task is to plan a short educational trip for them. Your plan must include:</p>
+<ul><li>three places in Kazakhstan (for example, a city, a natural area and a historical or cultural site);</li><li>one reason for choosing each place;</li><li>one thing visitors can learn at each place;</li><li>a simple order for visiting the places;</li><li>one possible challenge (time, distance, weather or cost) and how you would deal with it.</li></ul>
+<p>Present your plan as a 100–120-word travel proposal or a short oral presentation.</p>
+<p><b>Final critical-thinking question:</b> If you had to remove one place from your plan, which one would you remove and why? Explain your decision.</p></div>
+
+<h3>Student answer sheet</h3>
+<ul><li><b>Task 1 – Word Match:</b> 1 ___ 2 ___ 3 ___ 4 ___ 5 ___ · My example</li><li><b>Task 2 – Quiz:</b> topic, score, a new fact I learned</li><li><b>Task 3 – Landmarks:</b> landmark/place, visual clue, fact or opinion and why</li><li><b>Task 4 – Digital Explorer:</b> place, two reasons to recommend it, evidence from the resource</li><li><b>Task 5 – My Journey Plan:</b> places 1–3 with a reason for each, possible challenge and solution</li></ul>
+<p>What was the most interesting thing you discovered about Kazakhstan? Which task made you think the most? Why?</p>
+<h3>Assessment rubric</h3>
+<div class="wide"><table><tr><th>Task</th><th>Assessment criteria</th><th>Points</th></tr>
+<tr><td>1. Word Match</td><td>Correct vocabulary matching and relevant example</td><td>5</td></tr>
+<tr><td>2. Quiz</td><td>Quiz completion and thoughtful reflection</td><td>5</td></tr>
+<tr><td>3. Landmarks</td><td>Use of visual clues and fact/opinion reasoning</td><td>6</td></tr>
+<tr><td>4. Digital Explorer</td><td>Relevant information, explanation and evidence</td><td>6</td></tr>
+<tr><td>5. Journey Plan</td><td>Creative, realistic choices supported by reasons</td><td>8</td></tr>
+<tr><td>Total</td><td></td><td>30</td></tr></table></div>
+<h3>Online sources</h3>
+<ul><li><a href="https://thisiskazakhstan.kz/en/kazakhstan-expedition/" target="_blank" rel="noopener">Kazakhstan Expedition – interactive educational game</a></li><li><a href="https://thisiskazakhstan.kz/en/tools/kazakhstan-quiz/" target="_blank" rel="noopener">Tests about Kazakhstan – geography, history, nature and culture</a></li><li><a href="https://www.educaplay.com/learning-resources/25083600-landmark.html" target="_blank" rel="noopener">Landmarks – Educaplay Video Quiz</a></li><li><a href="https://www.gov.kz/org/mfa/projects/details/32?lang=en" target="_blank" rel="noopener">Kazakhstan – Land of the Great Steppe – official digital resource</a></li></ul>
+<p class="motto">Well done, explorer! Kazakhstan is full of stories waiting to be discovered.</p>
+<div class="pn"><a href="#rules">← Rules for group work</a><a href="#rubrics">Two rubrics →</a></div>
+</div></section>
+
+<!-- 04 -->
+<section class="pg paper" data-p="rubrics"><div class="in">
+<h2><span class="n">Task 04</span>Rubrics for assessing <i>two types of work</i></h2>
+<h3>1. Presentation assessment rubric</h3>
+<p class="ctx">Topic: “ICT in the Republic of Kazakhstan: Education – BilimClass, Statistics” (1–2 minutes)</p>
+<div class="wide"><table>
+<tr><th>Criteria</th><th>4 pts – Excellent</th><th>3 pts – Good</th><th>2 pts – Satisfactory</th><th>1 pt – Needs Improvement</th></tr>
+<tr><td>Topic coverage (education, BilimClass)</td><td>Topic fully covered: what BilimClass is, its functions and benefits are clearly explained.</td><td>Topic covered, but 1–2 important points are missing.</td><td>Topic partly covered; too many general phrases.</td><td>Topic not covered or off-topic.</td></tr>
+<tr><td>Statistical data</td><td>3 or more accurate, up-to-date facts; the source is named.</td><td>2 facts given; source shown.</td><td>Only 1 fact, or source not shown.</td><td>No statistics.</td></tr>
+<tr><td>Structure and timing (1–2 minutes)</td><td>Clear introduction, main part and conclusion; timing respected.</td><td>Structure present; timing off by 15–20 seconds.</td><td>Structure unclear, or presentation much too long/short.</td><td>No structure; timing not respected.</td></tr>
+<tr><td>Speaking skills</td><td>Clear and confident; no reading from notes; correct language.</td><td>Mostly confident; looks at notes 1–2 times.</td><td>Often reads text; quiet voice; some errors.</td><td>Only reads; difficult to understand.</td></tr>
+<tr><td>Sources and teamwork</td><td>Reliable sources shown; all members take equal part.</td><td>Sources shown; participation somewhat uneven.</td><td>Only 1 source, or participation uneven.</td><td>No sources; only one person speaks.</td></tr>
+</table></div>
+<p class="ctx">Total score: maximum 20. Grading scale: 18–20 – 5 (Excellent) · 14–17 – 4 (Good) · 10–13 – 3 (Satisfactory) · below 10 – 2.</p>
+
+<h3>2. ESL reading assessment rubric</h3>
+<p class="ctx">Text: “Oliver Twist – Life in the Workhouse” · Grade 6 · Tasks: Character Detective and Think Beyond the Text</p>
+<div class="wide"><table>
+<tr><th>Assessment criteria</th><th>80–100% – Excellent</th><th>70–79% – Good</th><th>60–69% – Satisfactory</th><th>50–59% – Needs Improvement</th></tr>
+<tr><td>Reading comprehension</td><td>Demonstrates excellent understanding of the text and identifies all important details.</td><td>Understands the main ideas and most details with minor mistakes.</td><td>Understands the general meaning but misses some important details.</td><td>Has difficulty understanding the text and identifying key information.</td></tr>
+<tr><td>Character analysis</td><td>Analyses all three characters’ actions, feelings and personalities in detail.</td><td>Analyses the characters and describes most of their qualities.</td><td>Gives basic descriptions but provides limited analysis.</td><td>Shows little understanding of the characters and their behaviour.</td></tr>
+<tr><td>Critical thinking</td><td>Gives thoughtful opinions, explains ideas clearly and makes meaningful connections.</td><td>Expresses relevant opinions with some explanations.</td><td>Gives simple opinions with limited explanations.</td><td>Has difficulty expressing personal opinions.</td></tr>
+<tr><td>Use of textual evidence</td><td>Uses relevant examples and sentences from the text to support all answers.</td><td>Uses appropriate examples to support most answers.</td><td>Uses few examples or gives unclear evidence.</td><td>Does not support answers with evidence from the text.</td></tr>
+<tr><td>Creativity and originality</td><td>Creates an original title and gives meaningful ideas about the story’s message in modern society.</td><td>Shows creativity and provides relevant ideas.</td><td>Gives simple ideas with limited originality.</td><td>Shows little creativity and struggles to develop ideas.</td></tr>
+</table></div>
+<p class="ctx">Final score out of 100%. Grading scale: 80–100% – Excellent · 70–79% – Good · 60–69% – Satisfactory · 50–59% – Needs Improvement.</p>
+<div class="pn"><a href="#quest">← Quest for Kazakhstan</a><a href="#gifted">Gifted and talented →</a></div>
+</div></section>
+
+<!-- 05 -->
+<section class="pg night" data-p="gifted"><div class="in">
+<h2><span class="n">Task 05</span>Reading tasks for <i>gifted and talented</i></h2>
+<p class="meta">Grade 6 · Text: “Oliver Twist – Life in the Workhouse”</p>
+<h3>Task 1 · Character Detective</h3>
+<p>Read the text and analyse the three characters. Complete the table using examples from the story.</p>
+<figure><img src="images/gift1.jpg" alt="Task 1 slide: a table with the characters Oliver Twist, the Master and Mr Bumble and the columns Action in the story and Personality/Feelings" style="border-radius:8px"></figure>
+<div class="wide"><table><tr><th>Character</th><th>Action in the story</th><th>Personality / Feelings</th></tr><tr><td>Oliver Twist</td><td></td><td></td></tr><tr><td>The Master</td><td></td><td></td></tr><tr><td>Mr Bumble</td><td></td><td></td></tr></table></div>
+<h3>Task 2 · Critical &amp; Creative Thinking</h3>
+<p>Think critically about Oliver’s experience. Complete all four activities using your own ideas and evidence from the text.</p>
+<ol><li>Give the story a new title.</li><li>Choose the most important moment in the story and explain why it is important.</li><li>Find a sentence or event that shows the difference between the powerful adults and the poor children.</li><li>What lesson can modern society learn from Oliver’s experience?</li></ol>
+<p class="ctx">Both tasks are assessed with the reading rubric in task 04.</p>
+<div class="orig"><a class="btn" href="https://canva.link/24ynarsy5uaj791" target="_blank" rel="noopener">Open my presentation in Canva</a></div>
+<div class="pn"><a href="#rubrics">← Two rubrics</a><a href="#essay">Essay on underachievers →</a></div>
+</div></section>
+
+<!-- 06 -->
+<section class="pg paper" data-p="essay"><div class="in">
+<h2><span class="n">Task 06</span>Essay on <i>underachievers</i></h2>
+<div class="essay">
+<h3>The reasons for underachievement of pupils</h3>
+<p>Every class has pupils who study worse than they can. Teachers call them underachievers. In my opinion, there are several reasons for this problem.</p>
+<p>First of all, many pupils have no motivation. They do not see why they need school subjects, so they do not try. If lessons are boring, or the tasks are too easy or too difficult, they quickly lose interest.</p>
+<p>Second, problems at home are very important. Some parents are too busy to help with homework, and some only shout when a child gets a bad mark. Pupils who feel alone or afraid often stop believing in themselves.</p>
+<p>Another reason is health and lifestyle. Pupils who sleep little or spend many hours on their phones cannot concentrate in class. Also, some children have learning difficulties, for example with reading or attention, and nobody notices them.</p>
+<p>Finally, friends can influence a pupil a lot. If classmates think that studying is not cool, a teenager may stop working to be like them.</p>
+<p>To sum up, underachievement has many causes, and it is rarely the pupil’s fault alone. Teachers and parents should talk to the child, find the real problem and give support. When pupils feel understood and see success in small steps, their results usually become better.</p>
+</div>
+<div class="pn"><a href="#gifted">← Gifted and talented</a><a href="#memo">Memo on Lesson Study →</a></div>
+</div></section>
+
+<!-- 07 -->
+<section class="pg leaf" data-p="memo"><div class="in">
+<h2><span class="n">Task 07</span>Memo on <i>Lesson Study</i></h2>
+<div class="memo">
+<div class="hd"><b>MEMO</b><br><b>To:</b> Teachers of the English department<br><b>From:</b> Alimkhan Dinara<br><b>Subject:</b> Lesson Study</div>
+<p><b>What it is.</b> Lesson Study is a collaborative approach in which teachers plan, teach, observe, analyse and improve lessons together.</p>
+<p><b>Origins.</b> It began in Japan, where it is called jugyō kenkyū. Makoto Yoshida translated the term into English in 1999, Stigler and Hiebert spread the approach in the West, and Pete Dudley developed and promoted it in the UK.</p>
+<p><b>Stages.</b> 1. Plan the lesson. 2. Teach and observe. 3. Reflect and generalize. 4. Revise the lesson. 5. Share the results.</p>
+<p><b>Styles of Lesson Study.</b> Reproductive (knowledge transfer); creative (stimulating initiative and motivation); emotional and value-oriented (uplifting values).</p>
+<p style="margin:0"><b>Benefits.</b> Collaboration among teachers, better teaching methods, student progress and professional growth.</p>
+</div>
+<figure><img src="images/memo.jpg" alt="Infographic: Lesson Study – a collaborative path to better teaching" style="border-radius:8px"><figcaption>My infographic “Lesson Study: A Collaborative Path to Better Teaching”</figcaption></figure>
+<div class="pn"><a href="#essay">← Essay on underachievers</a><a href="#leaders">Tests for defining leaders →</a></div>
+</div></section>
+
+<!-- 08 -->
+<section class="pg night" data-p="leaders"><div class="in">
+<h2><span class="n">Task 08</span>Two tests for <i>defining leaders</i></h2>
+<p class="lead">One test for teachers and one for students. Both are ready-made tests from the internet; the links lead to the originals.</p>
+<div class="card"><span class="tag">For teachers</span>
+<h3>Leadership Skills Assessment (LeadersAdapt)</h3>
+<p>The Leadership Skills Assessment evaluates leadership abilities in areas such as strategic thinking, communication, decision-making, teamwork, and influencing others. By answering 60 questions, participants identify their strongest leadership qualities and areas that need improvement.</p>
+<p class="scale">60 questions · in each question you choose between two leadership approaches · the result shows your top strengths and areas for development.</p>
+<a class="btn" href="https://www.leadersadapt.com/assessments/skills/" target="_blank" rel="noopener">Take the test on leadersadapt.com</a></div>
+<div class="card"><span class="tag">For students</span>
+<h3>Youth Leadership Questionnaire</h3>
+<p class="scale">Source: Texas Cooperative Extension, 4-H Youth Board Questionnaire · <a href="https://oda.tamu.edu/wp-content/uploads/2022/02/4-H-Online-Youth-Board-Pre.pdf" target="_blank" rel="noopener" style="color:var(--lime)">open the original (PDF)</a> · 11 statements, copied exactly. Choose the response that best reflects you.</p>
+<div id="yq"></div>
+<p class="res" id="yr" aria-live="polite">Answered 0 of 11</p></div>
+<div class="orig"><a class="btn" href="https://canva.link/1s9jfuocqh7jds1" target="_blank" rel="noopener">Open my presentation in Canva</a></div>
+<div class="pn"><a href="#memo">← Memo on Lesson Study</a><a href="#survey">Questionnaire →</a></div>
+</div></section>
+
+<!-- 09 -->
+<section class="pg paper" data-p="survey"><div class="in">
+<h2><span class="n">Task 09</span>Questionnaire on <i>inclusive education</i></h2>
+<p class="lead">I made an anonymous survey in Google Forms, “Inclusive Education Survey”. It explores opinions and experiences related to inclusive education, including classroom participation, equal opportunities and support for students with different educational needs. It has ten multiple-choice questions.</p>
+<a class="btn" href="https://forms.gle/GBUcghqWs9fhe63R6" target="_blank" rel="noopener">Open the survey in Google Forms</a>
+<ol class="qz" style="margin-top:28px">
+<li><b>Which educational level are you most familiar with?</b><ul><li>Primary education</li><li>Secondary education</li><li>Higher education</li><li>Vocational education</li><li>Other</li></ul></li>
+<li><b>Have you ever observed an inclusive classroom?</b><ul><li>Yes, many times</li><li>Yes, once or twice</li><li>No, but I would like to</li><li>No, never</li></ul></li>
+<li><b>How would you describe your attitude towards students with different learning needs?</b><ul><li>Very positive</li><li>Positive</li><li>Neutral</li><li>Negative</li><li>I am not sure</li></ul></li>
+<li><b>Do you think schools provide enough opportunities for students with special educational needs to participate in extracurricular activities?</b><ul><li>Yes, definitely</li><li>To some extent</li><li>No, not enough</li><li>I don’t know</li></ul></li>
+<li><b>What is the most important quality of a teacher in an inclusive classroom?</b><ul><li>Patience and understanding</li><li>Professional knowledge</li><li>Creativity and flexibility</li><li>Good communication skills</li><li>Ability to work in a team</li></ul></li>
+<li><b>How should teachers adapt lessons for students with different learning needs?</b><ul><li>Use different teaching methods</li><li>Provide individual tasks</li><li>Use visual and audio materials</li><li>Give students more time to complete tasks</li><li>Combine all these methods</li></ul></li>
+<li><b>Do you think students without special educational needs benefit from studying together with students who have special educational needs?</b><ul><li>Yes, because they learn to respect differences</li><li>Yes, because they develop communication skills</li><li>Yes, because they become more helpful and understanding</li><li>No, I don’t think so</li><li>I am not sure</li></ul></li>
+<li><b>Who should be mainly responsible for supporting students with special educational needs?</b><ul><li>Classroom teachers</li><li>Parents and families</li><li>School psychologists and special educators</li><li>School administration</li><li>All of them should work together</li></ul></li>
+<li><b>What can schools do to create a more inclusive learning environment?</b><ul><li>Organize awareness activities</li><li>Improve classroom accessibility</li><li>Provide individual support for students</li><li>Train teachers regularly</li><li>Encourage cooperation among students</li></ul></li>
+<li><b>How important is cooperation between teachers, parents, and specialists in inclusive education?</b><ul><li>Very important</li><li>Important</li><li>Moderately important</li><li>Not very important</li><li>Not important at all</li></ul></li>
+</ol>
+<div class="pn"><a href="#leaders">← Tests for defining leaders</a><a href="#results">Results and review →</a></div>
+</div></section>
+
+<!-- 10 -->
+<section class="pg night" data-p="results"><div class="in">
+<h2><span class="n">Task 10</span>Results of the survey and <i>a short review</i></h2>
+<p class="lead">15 people answered the questionnaire from task 09. Each chart is followed by its analysis; the overview is at the end.</p>
+<div id="rlist"></div>
+<h3>Overview of the survey</h3>
+<p>The survey included 15 respondents who answered questions about inclusive education. Familiarity with educational levels was led by vocational education (46.7%) and “other” (26.7%), while 66.7% had observed an inclusive classroom at least once. Attitudes toward students with different learning needs were mostly positive (33.3%) or very positive (26.7%), though 26.7% were neutral and 13.3% were unsure. Regarding extracurricular opportunities for special-needs students, 60% believed schools provide them only “to some extent”. Top teacher qualities identified were professional knowledge (33.3%) and creativity/flexibility (26.7%), while 40% favored combining methods to adapt lessons. All respondents saw peer benefits in inclusive classes, notably communication skills (40%) and helpfulness/understanding (33.3%). Shared responsibility across stakeholders was chosen by 53.3%. Key school improvements were regular teacher training and classroom accessibility (26.7% each), and 40% rated collaboration among teachers, parents, and specialists as very important. Overall, respondents show positive attitudes and value teamwork, but see room for growth in school support and opportunities. Given the small sample (n=15), the results are indicative only.</p>
+<p class="thanks">Thank you for visiting my portfolio</p>
+<div class="pn"><a href="#survey">← Questionnaire</a><a href="#tasks">Contents ↑</a></div>
+</div></section>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+/* survey results: question, analysis */
+var R=[
+["Which educational level are you most familiar with?","Almost half of the respondents (7 of 15, 46.7%) know vocational education best. 4 (26.7%) chose “Other”, 3 (20%) higher education and 1 (6.7%) primary education. Nobody chose secondary education."],
+["Have you ever observed an inclusive classroom?","10 of 15 (66.7%) have seen an inclusive classroom: 3 many times and 7 once or twice. 3 (20%) never have, and 2 (13.3%) have not seen one yet but would like to."],
+["How would you describe your attitude towards students with different learning needs?","9 of 15 (60%) are positive (5) or very positive (4). 4 (26.7%) are neutral, 2 (13.3%) are not sure, and nobody is negative."],
+["Do you think schools provide enough opportunities for students with special educational needs to participate in extracurricular activities?","Most respondents (9, 60%) think schools give these opportunities only to some extent. 4 (26.7%) say “yes, definitely”, 2 (13.3%) do not know, and nobody chose “no, not enough”."],
+["What is the most important quality of a teacher in an inclusive classroom?","Professional knowledge comes first (5, 33.3%), then creativity and flexibility (4, 26.7%), patience and understanding (3, 20%), good communication skills (2, 13.3%) and the ability to work in a team (1, 6.7%)."],
+["How should teachers adapt lessons for students with different learning needs?","6 respondents (40%) would combine all the methods. 4 (26.7%) chose different teaching methods, 3 (20%) individual tasks and 2 (13.3%) visual and audio materials. Nobody chose only giving more time."],
+["Do you think students without special educational needs benefit from studying together with students who have special educational needs?","All 15 respondents think other students benefit: 6 (40%) because they develop communication skills, 5 (33.3%) because they become more helpful and understanding, and 4 (26.7%) because they learn to respect differences."],
+["Who should be mainly responsible for supporting students with special educational needs?","More than half (8, 53.3%) say all of them should work together. Classroom teachers, school psychologists and special educators, and the school administration got 2 answers each (13.3%); parents and families got 1 (6.7%)."],
+["What can schools do to create a more inclusive learning environment?","Regular teacher training and better classroom accessibility lead with 4 answers each (26.7%). 3 (20%) chose awareness activities, 2 (13.3%) individual support and 2 (13.3%) cooperation among students."],
+["How important is cooperation between teachers, parents, and specialists in inclusive education?","Nobody thinks cooperation is unimportant: 6 (40%) say it is very important, 4 (26.7%) important and 5 (33.3%) moderately important."]
+];
+var box=$("#rlist");
+R.forEach(function(r,i){var d=document.createElement("div");d.className="rq";
+  var q=document.createElement("p");q.className="qt";q.textContent=(i+1)+". "+r[0];
+  var im=document.createElement("img");im.src="images/res"+(i+1)+".jpg";im.alt="Chart: answers to question "+(i+1)+", 15 responses";im.loading="lazy";
+  var a=document.createElement("p");a.innerHTML="<b>Analysis:</b> ";a.appendChild(document.createTextNode(r[1]));
+  d.appendChild(q);d.appendChild(im);d.appendChild(a);box.appendChild(d)});
+
+/* youth leadership questionnaire */
+var YQ=["I have confidence in myself","I am open-minded to other people's opinions","I am sensitive to other people's feelings","I am open to meeting new people","I am comfortable speaking in front of others","I listen well to what others say","I am interested in teaching other youth about decision making","I am comfortable leading discussions","I am interested in serving others and the community","I use parliamentary procedure effectively","I participate actively in groups"];
+var YL=["Never","Rarely","Sometimes","Most of the time","Always"];
+var yq=$("#yq");
+YQ.forEach(function(s,i){var w=document.createElement("div");w.className="st";
+  var p=document.createElement("p");p.id="yq"+i;p.style.margin="0";p.textContent=String.fromCharCode(97+i)+". "+s;
+  var sc=document.createElement("div");sc.className="sc";sc.setAttribute("role","radiogroup");sc.setAttribute("aria-labelledby",p.id);
+  YL.forEach(function(l,k){var lb=document.createElement("label"),inp=document.createElement("input"),sp=document.createElement("span");
+    inp.type="radio";inp.name="y"+i;inp.id="y"+i+"-"+(k+1);inp.value=k+1;sp.textContent=l;lb.appendChild(inp);lb.appendChild(sp);sc.appendChild(lb)});
+  w.appendChild(p);w.appendChild(sc);yq.appendChild(w)});
+document.addEventListener("change",function(e){if(!e.target.name||e.target.name.charAt(0)!=="y")return;
+  var v=YQ.map(function(_,i){var c=$('input[name="y'+i+'"]:checked');return c?+c.value:0}),n=v.filter(Boolean).length,o=$("#yr");
+  if(n<YQ.length){o.textContent="Answered "+n+" of "+YQ.length;return}
+  var avg=v.reduce(function(a,b){return a+b},0)/v.length,hi=[],lo=[],mx=Math.max.apply(null,v),mn=Math.min.apply(null,v);
+  v.forEach(function(x,i){var L=String.fromCharCode(97+i);if(x===mx)hi.push(L);if(x===mn)lo.push(L)});
+  o.textContent="Your average: "+avg.toFixed(1)+" of 5 ("+YL[Math.round(avg)-1]+"). Strongest: "+hi.join(", ")+". Weakest: "+lo.join(", ")+"."});
+
+/* navigation */
+var P=$$(".pg"),dr=$("#dr"),mb=$("#mb");
+function setDr(o){dr.classList.toggle("o",o);mb.setAttribute("aria-expanded",String(o));mb.textContent=o?"✕":"☰"}
+function go(){var h=(location.hash||"#home").slice(1),t=h==="tasks";if(t)h="home";if(!$('.pg[data-p="'+h+'"]'))h="home";
+  P.forEach(function(e){e.classList.toggle("act",e.dataset.p===h)});
+  $$("a",dr).forEach(function(a){a.classList.toggle("cur",a.getAttribute("href")==="#"+h)});setDr(false);
+  if(t){var c=$("#contents");setTimeout(function(){c.scrollIntoView()},30)}else window.scrollTo(0,0)}
+mb.addEventListener("click",function(){setDr(!dr.classList.contains("o"))});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")setDr(false)});
+document.addEventListener("click",function(e){if(dr.classList.contains("o")&&!dr.contains(e.target)&&!mb.contains(e.target))setDr(false)});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#tasks"]');if(a&&location.hash==="#tasks"){e.preventDefault();go()}});
+window.addEventListener("hashchange",go);go();
+})();
+</script>
