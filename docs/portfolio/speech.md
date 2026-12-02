@@ -1,31 +1,29 @@
-# Portfolio defence speech (about 5 minutes)
+# Portfolio defence speech: Khaldar Aigerim (about 5 minutes, B1)
 
 Good morning, dear teachers and classmates.
 
-My name is Khaldar Aigerim. I am a fourth-year student of English Language Education at Akhmet Baitursynuly Regional University. Today I want to show you my e-portfolio. I made it as a website, so you can open it on your phone or on a computer. It has ten tasks. Every task has its own page and its own colour.
+My name is Khaldar Aigerim. I am a fourth-year student at Akhmet Baitursynuly Regional University. My major is English Language Education. Today I want to show you my e-portfolio. It is a website with ten tasks. Every task has its own page. On the first page there is a list of all the links. You can click any link, and it opens.
 
-On the first page you can see a short text about me and the contents with all ten tasks. You just tap a title, and the task opens.
+Task one is an interview with a school English teacher. The topic is group work. I asked her five questions, and I show our talk as a Telegram chat. She says that group work helps students speak more. But the teacher needs clear roles, a time limit and feedback at the end.
 
-Task one is an interview with a school English teacher. The topic was group work. I asked her five questions, and I show our talk as a Telegram chat. The main idea from her answers is simple: group work helps students speak more, but it needs clear roles, a time limit and feedback at the end.
+Task two is rules for group work in the eleventh grade. There are ten rules in three parts: before we start, while we work, and at the end. For example, "Listen without interrupting" and "Keep to the deadline". There are also four roles: leader, timekeeper, speaker and secretary.
 
-Task two is rules for group work in the eleventh grade. I wrote ten rules and put them in three steps: before we start, while we work, and at the end. Under every rule there is a short example from a real lesson. I also added group roles: leader, timekeeper, speaker and secretary. And there are some useful phrases, for example, "Could you say more about that?"
+Task three is a quest on critical thinking for the seventh grade. The topic is travelling. There are five tasks, from easy to difficult. First, students guess famous places, like the Eiffel Tower and Baiterek. Then they watch a short video from the British Council. Then they decide if a sentence is a fact or an opinion. After that, they solve a logic puzzle. At the end, they write sixty words about a statement, for example "Travelling alone is better than travelling in a group".
 
-Task three is a quest on critical thinking for the seventh grade. The topic is travelling. There are five tasks, from easy to difficult. First, students guess famous places from clues. Then they watch a short video from the British Council. Then they decide if a sentence is a fact or an opinion. After that, they solve a logic puzzle, and at the end they write a short opinion text. Every online task has a link, and the text on my page is the same as on the website.
+Task four is two rubrics. The first rubric is analytic. It is for an essay in the eleventh grade. It has four parts: content, structure, language and argument. Each part gives up to twenty-five points, so the total is from zero to one hundred. The second rubric is holistic. It is for a monologue in the ninth grade. The student speaks for one and a half or two minutes, and the teacher gives one mark out of ten. An analytic rubric shows the student what to improve. A holistic rubric is faster.
 
-Task four is two rubrics. The first one is analytic, for an essay in the eleventh grade. It checks content, structure, language and argument one by one. Each part gives up to twenty-five points, so the total is from zero to one hundred. The second one is holistic, for a monologue in the ninth grade. The student speaks for one and a half to two minutes, and the teacher gives one score out of ten for the whole answer. I understood that an analytic rubric is better when students need detailed feedback, and a holistic rubric is faster.
+Task five is reading tasks for gifted students in the sixth grade. I used the textbook English Plus 6 from okulyk.kz, page 34. The text is "Danger! Humans!". It is about animals in danger. The book has easy questions. My tasks are more difficult. Students analyse numbers in the text, find facts and opinions, give their own opinion, and make a fact file about an animal from Kazakhstan's red list.
 
-Task five is reading tasks for gifted and talented students in the sixth grade. I took a real text from the textbook English Plus 6 on okulyk.kz, page 34. The text is about animals in danger. The book asks simple questions. My tasks ask students to analyse the text, to find facts and opinions, to give their own opinion, and to make a fact file about an animal from Kazakhstan's red list.
+Task six is an essay about underachievement. I think pupils usually do not fail because they are not clever. The main reasons are problems at home, low motivation, boring lessons and stress.
 
-Task six is an essay about the reasons for underachievement. In my opinion, pupils usually don't fail because they are not clever. The reasons are often problems at home, low motivation, boring lessons or stress.
+Task seven is a memo on Lesson Study. It is a short letter to English teachers. Lesson Study comes from Japan. Teachers plan a lesson together. One teacher teaches it, and the others watch the students. Then they discuss the lesson and make it better. Makoto Yoshida gave it the English name in 1999. In Kazakhstan, Pete Dudley helped to bring it to Nazarbayev Intellectual Schools.
 
-Task seven is a memo on Lesson Study. It is a short letter to teachers. Lesson Study came from Japan. Teachers plan a lesson together, one teacher teaches it, the others watch how the students learn, and then they discuss it and make the lesson better.
-
-Task eight is two leadership tests. The first test is for students, and the second one is for teachers. You can try both tests right on the website and see your result.
+Task eight is two tests for leaders. The first test is for students, and the second test is for teachers. You can do both tests on my website and see your result.
 
 Task nine is my questionnaire about inclusive education. I made it in Google Forms. It has ten questions, and every question has five answers.
 
-And task ten shows the results. Fourteen people answered. Ten of them said that inclusive education is absolutely essential. Half of them said that the biggest problem is weak training for teachers. So my main conclusion is this: a good attitude is not enough. Teachers need real, practical skills.
+Task ten shows the results. Fourteen people answered. Ten of them said that inclusive education is absolutely essential. Seven people said that the biggest problem is weak training for teachers. And eight people said that teachers need more professional development. So my conclusion is simple: a good attitude is not enough. Teachers need real skills.
 
-To finish, this portfolio helped me see what a teacher really does every day: plan, check, ask questions and listen to students. I also learned to check every source and every number.
+To finish, this portfolio helped me understand the work of a teacher. A teacher plans lessons, checks students' work fairly and listens to them.
 
-Thank you for listening. I am happy to answer your questions.
+Thank you for listening. I am ready to answer your questions.
