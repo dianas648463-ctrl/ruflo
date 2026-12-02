@@ -427,7 +427,7 @@ th{background:var(--wine-2);color:var(--gold-l);font:15px var(--f-cap);letter-sp
 <section class="pg" id="survey" data-p="survey"><div class="wrap">
   <div class="head"><span class="cap">Task IX</span><h2>Questionnaire on the topic <i>“Inclusive education”</i></h2></div>
   <div class="lattice" aria-hidden="true"></div>
-  <p class="intro">I made a questionnaire “Inclusive education” of ten multiple-choice questions in Google Forms. Questions 2 and 3 also have an “Other” option, so respondents can write their own answer. Seven people answered it; the results are in task X.</p>
+  <p class="intro">I made a questionnaire “Inclusive education” of ten multiple-choice questions in Google Forms. Questions 2 and 3 also have an “Other” option, so respondents can write their own answer. Thirteen people answered it; the results are in task X.</p>
   <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeKj8IEOjnlPnGxUEpKC_F0aEgauBzAoNzDxUEu5cq7dGNSJA/viewform" target="_blank" rel="noopener">Open the questionnaire in Google Forms ↗</a></p>
   <div class="folio"><h3>The questions</h3><ol class="qz" id="qz"></ol></div>
   <nav class="pn" aria-label="Task navigation"></nav>
@@ -437,9 +437,9 @@ th{background:var(--wine-2);color:var(--gold-l);font:15px var(--f-cap);letter-sp
 <section class="pg" id="review" data-p="review"><div class="wrap">
   <div class="head"><span class="cap">Task X</span><h2>Short review – <i>result of the questionnaire</i></h2></div>
   <div class="lattice" aria-hidden="true"></div>
-  <p class="intro">Seven people answered the questionnaire from task IX on 18 November 2026. Each chart shows how many respondents chose each answer (from the Google Forms responses) and is followed by my analysis. The short review is at the end.</p>
+  <p class="intro">Thirteen people answered the questionnaire from task IX. Each chart from Google Forms is followed by my analysis, and the short review is at the end.</p>
   <div id="rv"></div>
-  <div class="folio dark"><h3>Review</h3><p id="rvtext">Seven people answered my questionnaire, and all of them believe that inclusive education has a positive influence on the quality of education. Most respondents prefer an individual approach (4 of 7), want learning to follow each student’s pace (5 of 7) and think that teachers, parents and specialists should develop an individual education plan together (5 of 7). At the same time, the answers show real problems. Four respondents named limited resources or lack of funding as the main barrier, and the votes about what Kazakhstan should improve were split between teacher preparation, infrastructure and educational programmes. The question about separate specialists also divided the group: three agreed and three were neutral. For me as a future teacher, the main conclusion is that the attitude to inclusion is already positive, but schools need resources, trained teachers and close work with families. With only seven answers, these results show a tendency, not a general conclusion.</p></div>
+  <div class="folio dark"><h3>Review</h3><p id="rvtext">Thirteen people answered my questionnaire, and all of them believe that inclusive education has a positive influence on the quality of education. Most respondents prefer an individual approach (8 of 13), agree that schools need separate specialists (8 of 13) and think that learning should follow each student’s pace (8 of 13). More than half (7 of 13) want teachers, parents and specialists to develop an individual education plan together, but 5 people gave this job only to teachers. The answers also show problems. The most common barrier is lack of experience (5 of 13), and 6 respondents named lack of funding or limited resources. For Kazakhstan, respondents most often want better educational programmes (5) and teacher preparation (4). For me as a future teacher, this means that the attitude to inclusion is positive, but teachers need training and schools need resources. With 13 answers, the results show a tendency, not a general conclusion.</p></div>
   <nav class="pn" aria-label="Task navigation"></nav>
 </div></section>
 
@@ -459,7 +459,7 @@ var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){retu
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 
 /* task list: order, names and links */
-var T=[["home","","Home",""],["interview","I","Interview with a school teacher","Five questions about group work, in WhatsApp"],["rules","II","Rules for the group work","Eight rules, roles and a class contract"],["quest","III","Quest on the critical thinking","Five tasks on the Golden Man, from easy to hard"],["rubrics","IV","Rubrics for assessment (2 types of the work)","Analytic (essay, Grade 11) and holistic (monologue, Grade 9)"],["gifted","V","Reading tasks for gifted and talented","Grade 7 · English Plus 7, page 38"],["essay","VI","Essay on underachievers","The reasons for underachievement of pupils"],["memo","VII","Memo on Lesson Study","What it is, the cycle and a proposal"],["leaders","VIII","Two tests for defining leaders","123test and Psych Central, with sources"],["survey","IX","Questionnaire “Inclusive education”","Ten questions in Google Forms"],["review","X","Short review – result of the questionnaire","7 responses: charts, analysis and review"],["conclusion","✦","Conclusion","What I learned from the ten tasks"]];
+var T=[["home","","Home",""],["interview","I","Interview with a school teacher","Five questions about group work, in WhatsApp"],["rules","II","Rules for the group work","Eight rules, roles and a class contract"],["quest","III","Quest on the critical thinking","Five tasks on the Golden Man, from easy to hard"],["rubrics","IV","Rubrics for assessment (2 types of the work)","Analytic (essay, Grade 11) and holistic (monologue, Grade 9)"],["gifted","V","Reading tasks for gifted and talented","Grade 7 · English Plus 7, page 38"],["essay","VI","Essay on underachievers","The reasons for underachievement of pupils"],["memo","VII","Memo on Lesson Study","What it is, the cycle and a proposal"],["leaders","VIII","Two tests for defining leaders","123test and Psych Central, with sources"],["survey","IX","Questionnaire “Inclusive education”","Ten questions in Google Forms"],["review","X","Short review – result of the questionnaire","13 responses: charts, analysis and review"],["conclusion","✦","Conclusion","What I learned from the ten tasks"]];
 [$("#nav1"),$("#nav2")].forEach(function(ul){T.forEach(function(t){var li=el("li");var a=el("a","",'<b>'+(t[1]||"◆")+'</b><span>'+t[2]+'</span>');a.href="#"+t[0];li.appendChild(a);ul.appendChild(li)})});
 var tiles=$("#tiles");T.slice(1).forEach(function(t){var a=el("a","tile",'<span class="rh"><b>'+t[1]+'</b></span><span><strong>'+t[2]+'</strong><small>'+t[3]+'</small></span>');a.href="#"+t[0];tiles.appendChild(a)});
 $$(".pg[data-p]").forEach(function(pg){var nav=$(".pn",pg);if(!nav)return;var i=T.findIndex(function(t){return t[0]===pg.dataset.p});var p=T[i-1],n=T[i+1];
@@ -501,17 +501,17 @@ var stg=$("#stg");LS.forEach(function(x,i){if(i)stg.appendChild(el("span","","�
 
 /* IX survey + X review */
 var Q=[["How does inclusive education influence the quality of education in schools?",["Positively","Negatively","No influence"]],["What is the most effective way to support students with special educational needs?",["Individual approach","Additional lessons","Special equipment","Teacher assistance","Other"]],["Should schools have separate specialists to support students with learning difficulties?",["Agree","Neutral","Disagree","Other"]],["How can schools create a more supportive learning environment?",["Better facilities","Teacher training","Student cooperation","Psychological support"]],["What is the main reason some schools struggle to implement inclusion?",["Lack of funding","Lack of experience","Limited resources","Negative attitudes"]],["Which area of inclusive education needs the most improvement in Kazakhstan?",["Teacher preparation","School infrastructure","Educational programmes","Public awareness"]],["What role does peer support play in an inclusive classroom?",["Builds confidence","Improves communication","Creates friendship","All of the above"]],["How can digital technologies support inclusive learning?",["Audio materials","Educational applications","Assistive technologies","All of the above"]],["Should inclusive education be adapted to each student’s learning pace?",["Yes","No","Not always"]],["Who should participate in developing an individual education plan?",["Teachers","Parents","Specialists","All of the above"]]];
-var C=[[7,0,0],[4,1,2,0],[3,3,1],[1,3,0,3],[1,2,3,1],[2,2,2,1],[2,0,2,3],[4,1,1,1],[5,0,2],[1,0,1,5]];
-var AN=["All 7 respondents (100%) think that inclusive education influences the quality of education positively. Nobody chose “Negatively” or “No influence”.",
-"The individual approach leads with 4 answers (57.1%). Special equipment got 2 (28.6%) and additional lessons 1 (14.3%). Nobody chose teacher assistance or wrote their own answer.",
-"Opinions are divided: 3 respondents (42.9%) agree that schools need separate specialists, 3 (42.9%) are neutral and 1 (14.3%) disagrees.",
-"Psychological support and teacher training got 3 answers each (42.9%), better facilities 1 (14.3%). Nobody chose student cooperation.",
-"Limited resources is the main reason for 3 respondents (42.9%). Lack of experience got 2 (28.6%), lack of funding and negative attitudes 1 each (14.3%). So 4 of 7 point to money or resources.",
-"There is no clear leader: teacher preparation, school infrastructure and educational programmes got 2 answers each (28.6%), public awareness 1 (14.3%).",
-"3 respondents (42.9%) chose “All of the above”. 2 (28.6%) said that peer support builds confidence and 2 (28.6%) that it creates friendship. Nobody chose only “Improves communication”.",
-"Audio materials lead with 4 answers (57.1%). Educational applications, assistive technologies and “All of the above” got 1 answer each (14.3%).",
-"5 respondents (71.4%) say yes and 2 (28.6%) say “not always”. Nobody says no.",
-"5 respondents (71.4%) think that teachers, parents and specialists should all take part. 1 chose only specialists and 1 only teachers (14.3% each); nobody chose only parents."];
+var C=[[13,0,0],[8,2,3,0],[8,4,1],[5,4,1,3],[3,5,3,2],[4,3,5,1],[3,3,3,4],[6,2,2,3],[8,2,3],[5,0,1,7]];
+var AN=["All 13 respondents (100%) think that inclusive education influences the quality of education positively. Nobody chose “Negatively” or “No influence”.",
+"The individual approach leads with 8 answers (61.5%). Special equipment got 3 (23.1%) and additional lessons 2 (15.4%). Nobody chose teacher assistance or wrote their own answer.",
+"Most respondents, 8 of 13 (61.5%), agree that schools need separate specialists. 4 (30.8%) are neutral and only 1 (7.7%) disagrees.",
+"Better facilities come first with 5 answers (38.5%), then teacher training with 4 (30.8%) and psychological support with 3 (23.1%). Only 1 person (7.7%) chose student cooperation.",
+"Lack of experience is named most often: 5 answers (38.5%). Lack of funding and limited resources got 3 each (23.1%), negative attitudes 2 (15.4%). Together, 6 of 13 point to money or resources.",
+"Educational programmes need the most improvement for 5 respondents (38.5%), teacher preparation for 4 (30.8%) and school infrastructure for 3 (23.1%). Only 1 (7.7%) chose public awareness.",
+"The answers are almost equal: 4 respondents (30.8%) chose “All of the above”, and builds confidence, improves communication and creates friendship got 3 answers each (23.1%). So people see several roles of peer support at once.",
+"Audio materials lead with 6 answers (46.2%). “All of the above” got 3 (23.1%), educational applications and assistive technologies 2 each (15.4%).",
+"8 respondents (61.5%) say yes, 3 (23.1%) say “not always” and 2 (15.4%) say no.",
+"7 respondents (53.8%) think that teachers, parents and specialists should all take part. 5 (38.5%) gave this job only to teachers and 1 (7.7%) only to specialists. Nobody chose only parents."];
 var qz=$("#qz"),rv=$("#rv"),NS="http://www.w3.org/2000/svg";
 function bars(q,c){var mx=Math.max.apply(null,c),w=el("div","bars");w.setAttribute("role","list");
  q.forEach(function(o,i){var r=el("div","br");r.setAttribute("role","listitem");r.appendChild(el("span","bl",o));
@@ -520,7 +520,7 @@ function bars(q,c){var mx=Math.max.apply(null,c),w=el("div","bars");w.setAttribu
  return w}
 Q.forEach(function(q,i){var li=el("li","","<b>"+q[0]+"</b>");var ul=el("ul");q[1].forEach(function(o){ul.appendChild(el("li","",o))});li.appendChild(ul);qz.appendChild(li);
  var c=el("div","folio rq");c.appendChild(el("h4","","Question "+(i+1)));c.appendChild(el("p","qt",q[0]));
- var opts=q[1].filter(function(o){return o!=="Other"});c.appendChild(bars(opts,C[i]));
+ var opts=q[1].filter(function(o){return o!=="Other"});var fg=el("figure");var im=new Image();im.src="images/res"+(i+1)+".jpg";im.loading="lazy";im.className="shot";im.alt="Google Forms chart, 13 responses: "+opts.map(function(o,k){return o+" "+C[i][k]}).join(", ");fg.appendChild(im);fg.appendChild(el("figcaption","","Google Forms, 13 responses"));c.appendChild(fg);
  var an=el("p","","<b>Analysis:</b> ");an.appendChild(document.createTextNode(AN[i]));c.appendChild(an);rv.appendChild(c)});
 })();
 </script>
