@@ -1,29 +1,39 @@
-# Portfolio defence speech: Khaldar Aigerim (about 5 minutes, B1)
+# Portfolio defence speech: Khaldar Aigerim (about 5 minutes, very simple English A1–A2)
 
-Good morning, dear teachers and classmates.
+## Hello (30 seconds)
 
-My name is Khaldar Aigerim. I am a fourth-year student at Akhmet Baitursynuly Regional University. My major is English Language Education. Today I want to show you my e-portfolio. It is a website with ten tasks. Every task has its own page. On the first page there is a list of all the links. You can click any link, and it opens.
+Good morning, dear teachers. My name is Khaldar Aigerim. I am a fourth-year student. I study English Language Education at Akhmet Baitursynuly Regional University. Today I want to show you my portfolio.
 
-Task one is an interview with a school English teacher. The topic is group work. I asked her five questions, and I show our talk as a Telegram chat. She says that group work helps students speak more. But the teacher needs clear roles, a time limit and feedback at the end.
+My portfolio is a website. It has ten tasks. Every task has its own page. You click on a task, and it opens. On the first page there is also a list of all the links.
 
-Task two is rules for group work in the eleventh grade. There are ten rules in three parts: before we start, while we work, and at the end. For example, "Listen without interrupting" and "Keep to the deadline". There are also four roles: leader, timekeeper, speaker and secretary.
+## Tasks 1, 2 and 3 (1 minute 20 seconds)
 
-Task three is a quest on critical thinking for the seventh grade. The topic is travelling. There are five tasks, from easy to difficult. First, students guess famous places, like the Eiffel Tower and Baiterek. Then they watch a short video from the British Council. Then they decide if a sentence is a fact or an opinion. After that, they solve a logic puzzle. At the end, they write sixty words about a statement, for example "Travelling alone is better than travelling in a group".
+Task one is an interview. I talked to a school English teacher in Telegram. I asked her five questions about group work. She said: group work helps students speak more. Shy students feel better in a small group. Every student has a job: leader, timekeeper, speaker or secretary. The teacher also needs clear rules and a time limit.
 
-Task four is two rubrics. The first rubric is analytic. It is for an essay in the eleventh grade. It has four parts: content, structure, language and argument. Each part gives up to twenty-five points, so the total is from zero to one hundred. The second rubric is holistic. It is for a monologue in the ninth grade. The student speaks for one and a half or two minutes, and the teacher gives one mark out of ten. An analytic rubric shows the student what to improve. A holistic rubric is faster.
+Task two is rules for group work in the eleventh grade. I wrote ten rules. For example: "Listen without interrupting." "Keep to the deadline." There are also useful phrases, like "Could you say more about that?"
 
-Task five is reading tasks for gifted students in the sixth grade. I used the textbook English Plus 6 from okulyk.kz, page 34. The text is "Danger! Humans!". It is about animals in danger. The book has easy questions. My tasks are more difficult. Students analyse numbers in the text, find facts and opinions, give their own opinion, and make a fact file about an animal from Kazakhstan's red list.
+Task three is a quest for the seventh grade. The topic is travelling. There are five tasks. They go from easy to difficult. First, students guess famous places, like the Eiffel Tower and Baiterek. Then they watch a short video. Then they find facts and opinions. Then they solve a logic puzzle. In the last task, they write sixty words about a statement.
 
-Task six is an essay about underachievement. I think pupils usually do not fail because they are not clever. The main reasons are problems at home, low motivation, boring lessons and stress.
+## Tasks 4, 5 and 6 (1 minute 20 seconds)
 
-Task seven is a memo on Lesson Study. It is a short letter to English teachers. Lesson Study comes from Japan. Teachers plan a lesson together. One teacher teaches it, and the others watch the students. Then they discuss the lesson and make it better. Makoto Yoshida gave it the English name in 1999. In Kazakhstan, Pete Dudley helped to bring it to Nazarbayev Intellectual Schools.
+Task four is two rubrics. The first rubric is for an essay in the eleventh grade. It has four parts: content, structure, language and argument. Each part is 25 points. All together it is 100 points. The second rubric is for a monologue in the ninth grade. The student speaks for one or two minutes. The teacher gives one mark from 1 to 10.
 
-Task eight is two tests for leaders. The first test is for students, and the second test is for teachers. You can do both tests on my website and see your result.
+Task five is reading tasks for gifted students in the sixth grade. I took the book English Plus 6 from okulyk.kz, page 34. The text is "Danger! Humans!". It is about animals in danger. The book has easy tasks. My four tasks are more difficult. Students think about numbers, find facts and opinions, give their opinion and make a fact file about an animal from Kazakhstan.
 
-Task nine is my questionnaire about inclusive education. I made it in Google Forms. It has ten questions, and every question has five answers.
+Task six is an essay. The topic is: why do some pupils study badly? I think the reasons are problems at home, low motivation, boring lessons and stress. Pupils are not bad. They need help.
 
-Task ten shows the results. Fourteen people answered. Ten of them said that inclusive education is absolutely essential. Seven people said that the biggest problem is weak training for teachers. And eight people said that teachers need more professional development. So my conclusion is simple: a good attitude is not enough. Teachers need real skills.
+## Tasks 7, 8, 9 and 10 (1 minute 20 seconds)
 
-To finish, this portfolio helped me understand the work of a teacher. A teacher plans lessons, checks students' work fairly and listens to them.
+Task seven is a memo about Lesson Study. Lesson Study comes from Japan. Teachers plan a lesson together. One teacher teaches. Other teachers watch the students. Then they talk and make the lesson better.
 
-Thank you for listening. I am ready to answer your questions.
+Task eight is two tests for leaders. The first test is for students. The second test is for teachers. I did not write these tests. I took them from the internet, and every test has a link. You can do both tests on my website.
+
+Task nine is my questionnaire. I made it in Google Forms. It has ten questions about inclusive education. Every question has five answers.
+
+Task ten shows the answers. Fourteen people answered. Ten people said: inclusive education is very important. Seven people said: the big problem is teacher training. So teachers need to learn more.
+
+## The end (30 seconds)
+
+This portfolio helped me a lot. I learned how to plan lessons, how to check students' work and how to listen to students. I want to be a good teacher.
+
+Thank you for listening. I am ready for your questions.
